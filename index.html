@@ -25,7 +25,6 @@
   </head>
 
   <body class="bg-black text-white font-sans overflow-x-hidden">
-    <!-- Navbar -->
     <header
       id="navbar"
       class="fixed top-0 left-0 w-full flex justify-between items-center px-10 py-6 z-50 transition-all duration-500"
@@ -37,11 +36,9 @@
         <a href="#specs" class="hover:text-white transition">Specs</a>
         <a href="#buy" class="hover:text-white transition">Buy</a>
       </nav>
-      <!-- Mobile -->
       <button id="menuBtn" class="md:hidden text-2xl">☰</button>
     </header>
 
-    <!-- MOBILE MENU -->
     <div
       id="mobileMenu"
       class="fixed inset-0 bg-black hidden flex flex-col items-center justify-center gap-10 text-2xl z-40"
@@ -55,11 +52,9 @@
       </button>
     </div>
 
-    <!-- Hero -->
     <section
       class="fade-section relative h-screen flex items-center justify-center text-center px-6"
     >
-      <!-- Background Image -->
       <img
         src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=2000"
         class="absolute inset-0 w-full h-full object-cover opacity-40"
@@ -86,7 +81,6 @@
       </div>
     </section>
 
-    <!-- Product -->
     <section
       id="product"
       class="fade-section min-h-screen flex items-center justify-center px-6 bg-black"
@@ -105,7 +99,6 @@
       </div>
     </section>
 
-    <!-- Story -->
     <section class="fade-section min-h-screen flex items-center px-6 bg-black">
       <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20 items-center">
         <div>
@@ -130,7 +123,6 @@
       </div>
     </section>
 
-    <!-- Specs -->
     <section
       id="specs"
       class="fade-section py-32 border-t border-gray-900 bg-black"
@@ -157,7 +149,6 @@
       </div>
     </section>
 
-    <!-- Buy -->
     <section
       id="buy"
       class="fade-section min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black to-gray-900"
@@ -180,7 +171,6 @@
     </footer>
 
     <script>
-      // Mobile menu
       const menuBtn = document.getElementById("menuBtn");
       const mobileMenu = document.getElementById("mobileMenu");
 
@@ -190,7 +180,6 @@
 
       menuBtn.addEventListener("click", toggleMenu);
 
-      // Navbar blur
       const navbar = document.getElementById("navbar");
 
       window.addEventListener("scroll", () => {
@@ -211,7 +200,6 @@
         }
       });
 
-      // Scroll reveal
       const sections = document.querySelectorAll(".fade-section");
 
       const observer = new IntersectionObserver(
