@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUREX X1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .fade-section {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1s ease;
+      }
+
+      .fade-section.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body class="bg-black text-white font-sans overflow-x-hidden">
+    <!-- Navbar -->
+    <header
+      id="navbar"
+      class="fixed top-0 left-0 w-full flex justify-between items-center px-10 py-6 z-50 transition-all duration-500"
+    >
+      <h1 class="text-xl tracking-[0.3em] font-semibold">AUREX</h1>
+
+      <nav class="hidden md:flex gap-10 text-sm tracking-wide text-gray-300">
+        <a href="#product" class="hover:text-white transition">Product</a>
+        <a href="#specs" class="hover:text-white transition">Specs</a>
+        <a href="#buy" class="hover:text-white transition">Buy</a>
+      </nav>
+      <!-- Mobile -->
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-black hidden flex flex-col items-center justify-center gap-10 text-2xl z-40"
+    >
+      <a href="#product" onclick="toggleMenu()">Product</a>
+      <a href="#specs" onclick="toggleMenu()">Specs</a>
+      <a href="#buy" onclick="toggleMenu()">Buy</a>
+
+      <button onclick="toggleMenu()" class="absolute top-6 right-6 text-3xl">
+        ✕
+      </button>
+    </div>
+
+    <!-- Hero -->
+    <section
+      class="fade-section relative h-screen flex items-center justify-center text-center px-6"
+    >
+      <!-- Background Image -->
+      <img
+        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=2000"
+        class="absolute inset-0 w-full h-full object-cover opacity-40"
+      />
+
+      <div class="relative z-10">
+        <h2
+          class="text-6xl md:text-8xl font-extrabold leading-none tracking-tight"
+        >
+          Meet the Future
+          <br />
+          <span class="text-gray-400">AUREX X1</span>
+        </h2>
+
+        <p class="mt-8 text-gray-300 max-w-xl mx-auto text-lg">
+          Precision engineered. Designed for those who demand more.
+        </p>
+
+        <button
+          class="mt-12 border border-white px-10 py-4 hover:bg-white hover:text-black transition duration-500 hover:scale-105"
+        >
+          Explore
+        </button>
+      </div>
+    </section>
+
+    <!-- Product -->
+    <section
+      id="product"
+      class="fade-section min-h-screen flex items-center justify-center px-6 bg-black"
+    >
+      <div class="text-center max-w-5xl">
+        <h3 class="text-5xl md:text-6xl font-bold mb-16">
+          Crafted to Perfection
+        </h3>
+
+        <div class="w-full h-[500px] rounded-3xl overflow-hidden shadow-2xl">
+          <img
+            src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?q=80&w=2000"
+            class="w-full h-full object-cover hover:scale-105 transition duration-700"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="fade-section min-h-screen flex items-center px-6 bg-black">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+        <div>
+          <h3 class="text-5xl font-bold leading-tight">
+            Technology
+            <br />
+            Meets Elegance
+          </h3>
+
+          <p class="mt-8 text-gray-400 text-lg">
+            AUREX X1 is engineered with aerospace-grade aluminum and powered by
+            next-generation performance architecture.
+          </p>
+        </div>
+
+        <div class="h-[450px] rounded-2xl overflow-hidden shadow-xl">
+          <img
+            src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?q=80&w=2000"
+            class="w-full h-full object-cover hover:scale-105 transition duration-700"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Specs -->
+    <section
+      id="specs"
+      class="fade-section py-32 border-t border-gray-900 bg-black"
+    >
+      <div class="max-w-6xl mx-auto text-center px-6">
+        <h3 class="text-5xl md:text-6xl font-bold mb-24">Specifications</h3>
+
+        <div class="grid md:grid-cols-3 gap-20 text-gray-300">
+          <div>
+            <h4 class="text-4xl font-semibold text-white">48h</h4>
+            <p class="mt-6">Battery Life</p>
+          </div>
+
+          <div>
+            <h4 class="text-4xl font-semibold text-white">AMOLED</h4>
+            <p class="mt-6">Ultra Retina Display</p>
+          </div>
+
+          <div>
+            <h4 class="text-4xl font-semibold text-white">5ATM</h4>
+            <p class="mt-6">Water Resistance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy -->
+    <section
+      id="buy"
+      class="fade-section min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black to-gray-900"
+    >
+      <h3 class="text-6xl md:text-7xl font-bold">Own the Future</h3>
+
+      <p class="mt-8 text-gray-400 text-xl">Starting at $499</p>
+
+      <button
+        class="mt-12 bg-white text-black px-12 py-5 text-lg transition duration-500 hover:scale-110 hover:shadow-2xl"
+      >
+        Buy Now
+      </button>
+    </section>
+
+    <footer
+      class="py-12 text-center text-gray-600 text-sm border-t border-gray-900"
+    >
+      © 2026 AUREX. All rights reserved.
+    </footer>
+
+    <script>
+      // Mobile menu
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      function toggleMenu() {
+        mobileMenu.classList.toggle("hidden");
+      }
+
+      menuBtn.addEventListener("click", toggleMenu);
+
+      // Navbar blur
+      const navbar = document.getElementById("navbar");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add(
+            "bg-black/70",
+            "backdrop-blur",
+            "border-b",
+            "border-gray-800",
+          );
+        } else {
+          navbar.classList.remove(
+            "bg-black/70",
+            "backdrop-blur",
+            "border-b",
+            "border-gray-800",
+          );
+        }
+      });
+
+      // Scroll reveal
+      const sections = document.querySelectorAll(".fade-section");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+            }
+          });
+        },
+        { threshold: 0.2 },
+      );
+
+      sections.forEach((section) => observer.observe(section));
+    </script>
+  </body>
+</html>
